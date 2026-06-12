@@ -329,8 +329,8 @@ dotnet --version
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/unit-conversion-api.git
-cd unit-conversion-api
+git clone https://github.com/dhirucha/UnitConversionApi.git
+cd UnitConversionApi
 ```
 
 ### 2. Restore Dependencies
